@@ -1,9 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="rgb(130, 112, 255)"/><stop offset="1" stop-color="rgb(52, 40, 170)"/></linearGradient></defs>
-<rect width="512" height="512" rx="112" fill="url(#g)"/>
-<rect x="88" y="246" width="336" height="190" rx="26" fill="#281f80"/>
-<rect x="104" y="262" width="70" height="158" rx="14" fill="#fff"/><rect x="182" y="262" width="70" height="158" rx="14" fill="#fff"/><rect x="260" y="262" width="70" height="158" rx="14" fill="#fff"/><rect x="338" y="262" width="70" height="158" rx="14" fill="#fff"/><rect x="156" y="262" width="44" height="92" rx="9" fill="#2a2280"/><rect x="234" y="262" width="44" height="92" rx="9" fill="#2a2280"/><rect x="312" y="262" width="44" height="92" rx="9" fill="#2a2280"/>
-<g fill="none" stroke="#fff" stroke-width="26" stroke-linecap="round">
-<path d="M196 168a85 85 0 0 1 120 0"/><path d="M152 124a147 147 0 0 1 208 0"/></g>
-<circle cx="256" cy="208" r="22" fill="#fff"/>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8270ff"/><stop offset="1" stop-color="#3428aa"/></linearGradient></defs>
+<g id="bg"><rect width="512" height="512" rx="112" fill="url(#g)"/></g>
+<g id="fg">
+<rect x="112" y="252" width="288" height="146" rx="26" fill="#241b78"/>
+<path fill="#fff" d="M126 266h80v118h-66a14 14 0 0 1-14-14zM216 266h80v118h-80zM306 266h80v104a14 14 0 0 1-14 14h-66z"/>
+<path fill="#241b78" d="M185 260h52v64a10 10 0 0 1-10 10h-32a10 10 0 0 1-10-10zM275 260h52v64a10 10 0 0 1-10 10h-32a10 10 0 0 1-10-10z"/>
+<g fill="none" stroke="#fff" stroke-width="26" stroke-linecap="round"><path d="M203 176a75 75 0 0 1 106 0"/><path d="M165 134a129 129 0 0 1 182 0"/></g>
+<circle cx="256" cy="215" r="20" fill="#fff"/>
+</g>
 </svg>
